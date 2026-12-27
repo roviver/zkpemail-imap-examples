@@ -1,0 +1,14 @@
+{
+  "name": "zkpemail-imap-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal working examples for connecting to zkpemail IMAP mailboxes over SSL/TLS (port 993) using Python, Node.js, OpenSSL, and PowerShell.",
+  "scripts": {
+    "start": "node list_inbox.mjs"
+  },
+  "dependencies": {
+    "imapflow": "^1.0.171"
+  },
+  "license": "MIT"
+}
